@@ -11,7 +11,7 @@
 </html>
 <?php
 $connect=mysqli_connect("localhost","root","","bus_service");
-$busid = $_POST['busid'];
+$busid = (int)$_POST['busid'];
 $sql = "select * from bus_info where id=$busid";
 $result = mysqli_query($connect,$sql);
 $response = "<div>";
